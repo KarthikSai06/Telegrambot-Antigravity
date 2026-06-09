@@ -1,0 +1,9 @@
+node_modules/
+.env
+screen.png
+agent_responses.txt
+latest_reply.txt
+agent_command_request.json
+agent_command_result.json
+ai_queue.txt
+*.log
